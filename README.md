@@ -17,6 +17,7 @@ Hecho con software libre (three.js, Blender) y datos abiertos.
 - Texturas de materiales: ambientCG (CC0). Fachadas en textura de los edificios lejanos: generadas con IA.
 - Cielo (HDRI) y árbol (jacaranda): Poly Haven (CC0); el árbol se renderizó en Blender como sprite.
 - Muebles reales del 317: silla lounge mid-century, otomana, butacos, mesa de centro, lámpara colgante, planta y cojines escaneados de Poly Haven (CC0). El edredón y el pie de cama son tela simulada en Blender; el sofá, la cama y el resto del mobiliario a medida siguen modelados con las medidas del diseño.
+- Más muebles reales del 317: sofá cama AmazonBasics de 180 cm, silla Rivet Swope, colgantes y tapete Stone & Beam, de Amazon Berkeley Objects (© Amazon.com, licencia CC BY 4.0, https://creativecommons.org/licenses/by/4.0/); el sofá y los colgantes van teñidos con los colores del diseño. El sanitario Laufen y la grifería Grohe (CAD de fabricante) salen solo en los renders y en el splat; los visores y el IFC llevan piezas genéricas en su lugar.
 - Fotos: renders de Blender Cycles con la geometría del visor; la versión «como foto» es el render retocado con IA (ChatGPT), con personas, carros, árboles y cielo ilustrativos.
 - UNO62: modelado a partir del ayudaventas publicado por el proyecto (representación aproximada, no planos de obra).
 - Parqueaderos, bloque comunal y cerramiento de UNO62: planta general del ayudaventas (la altura del muro es supuesta).
