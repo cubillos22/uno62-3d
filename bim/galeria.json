@@ -2,19 +2,39 @@
  "grupos": [
   {
    "titulo": "El 317 con muebles reales",
-   "nota": "Render de Cycles: Eames, otomana, butacos, mesa, lámpara, planta y cojines escaneados (Poly Haven, CC0); edredón y pie de cama simulados como tela.",
+   "nota": "Render de Cycles con modelos de productos reales: Amazon Berkeley Objects y Objaverse (CC BY), Poly Haven (CC0); sanitario y lavamanos Laufen y grifería Grohe solo en render; edredón y pie de cama simulados como tela.",
    "fotos": [
     {
+     "src": "reales/cam_bano_lavamanos.jpg",
+     "titulo": "Lavamanos Laufen Pro con grifería negra Grohe"
+    },
+    {
      "src": "reales/cam_bano_real.jpg",
-     "titulo": "Baño con sanitario Laufen y grifería Grohe"
+     "titulo": "Baño con sanitario Laufen suspendido"
+    },
+    {
+     "src": "reales/cam_bici.jpg",
+     "titulo": "Bici colgada en el clóset de la entrada (puerta abierta)"
+    },
+    {
+     "src": "reales/cam_cocina.jpg",
+     "titulo": "Barra con butacos Elden en cuero cognac"
     },
     {
      "src": "reales/cam_eames.jpg",
      "titulo": "Rincón Eames real"
     },
     {
+     "src": "reales/cam_lavanderia.jpg",
+     "titulo": "Torre de lavado, microondas y nevera (puertas abiertas)"
+    },
+    {
      "src": "reales/cam_mezz_cama.jpg",
      "titulo": "Cama con ropa de cama real"
+    },
+    {
+     "src": "reales/cam_robot.jpg",
+     "titulo": "Robot aspiradora en su garaje bajo la escalera"
     },
     {
      "src": "reales/cam_sala_ventana.jpg",

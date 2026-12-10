@@ -17,7 +17,23 @@ Hecho con software libre (three.js, Blender) y datos abiertos.
 - Texturas de materiales: ambientCG (CC0). Fachadas en textura de los edificios lejanos: generadas con IA.
 - Cielo (HDRI) y árbol (jacaranda): Poly Haven (CC0); el árbol se renderizó en Blender como sprite.
 - Muebles reales del 317: silla lounge mid-century, otomana, butacos, mesa de centro, lámpara colgante, planta y cojines escaneados de Poly Haven (CC0). El edredón y el pie de cama son tela simulada en Blender; el sofá, la cama y el resto del mobiliario a medida siguen modelados con las medidas del diseño.
-- Más muebles reales del 317: sofá cama AmazonBasics de 180 cm, silla Rivet Swope, colgantes y tapete Stone & Beam, de Amazon Berkeley Objects (© Amazon.com, licencia CC BY 4.0, https://creativecommons.org/licenses/by/4.0/); el sofá y los colgantes van teñidos con los colores del diseño. El sanitario Laufen y la grifería Grohe (CAD de fabricante) salen solo en los renders y en el splat; los visores y el IFC llevan piezas genéricas en su lugar.
+<!-- creditos -->
+- Muebles y equipos reales del 317 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, salvo donde se indica):
+  - AmazonBasics sofá cama de 3 puestos, 180 × 86 × 81 cm: Amazon Berkeley Objects, modelo B07R3TX83H, CC BY 4.0 (Amazon.com).
+  - Rivet Swope, silla giratoria de escritorio: Amazon Berkeley Objects, modelo B075Z8769G, CC BY 4.0 (Amazon.com).
+  - Stone & Beam, colgante de domo (teñido al naranja del diseño): Amazon Berkeley Objects, modelo B0716WM8TJ, CC BY 4.0 (Amazon.com).
+  - Laufen Pro H8209660, sanitario suspendido sin borde: laufen.com, archivo 3D de la ficha del producto, CAD del fabricante para planear y renderizar espacios. Solo en renders y en el splat; el visor y el IFC llevan una pieza genérica en su lugar.
+  - Grohe Essence 23590001, monomando de lavamanos (acabado negro): grohe.com, archivo STEP de la ficha del producto, CAD del fabricante para proyectos. Solo en renders y en el splat; el visor y el IFC llevan una pieza genérica en su lugar.
+  - Stone & Beam, tapete redondo de 1,60 m, gris y naranja: Amazon Berkeley Objects, modelo B07HSF7LWP, CC BY 4.0 (Amazon.com).
+  - Stone & Beam Elden, butaco de barra sin espaldar en cuero cognac, 66 cm: Amazon Berkeley Objects, modelo B07QFRT4NR, CC BY 4.0 (Amazon.com).
+  - Microondas en acero con frente negro: Objaverse / Sketchfab: «Micro-ondes» de boitaloran, CC BY 4.0 (boitaloran) (https://sketchfab.com/3d-models/3e4e78ea50844879a87064c6ee021762).
+  - Nevera de dos puertas en acero gris: Objaverse / Sketchfab: «Refrigerator - Grey Polished Metal» de Glowbox 3D, CC BY 4.0 (Glowbox 3D) (https://sketchfab.com/3d-models/2071bda681b642218b6829b82e4fd93b).
+  - Lavadora de carga frontal blanca (abajo de la torre de ropas): Objaverse / Sketchfab: «غساله4» de eyes360vr, CC BY 4.0 (eyes360vr) (https://sketchfab.com/3d-models/a2dce5767c2941988e3bd90e41ba80c9).
+  - Secadora de carga frontal blanca (arriba de la torre de ropas): Objaverse / Sketchfab: «غساله4» de eyes360vr, CC BY 4.0 (eyes360vr) (https://sketchfab.com/3d-models/a2dce5767c2941988e3bd90e41ba80c9).
+  - Bicicleta de ruta clásica, colgada vertical del gancho: Objaverse / Sketchfab: «old bicycle» de Jonefv, CC BY 4.0 (Jonefv) (https://sketchfab.com/3d-models/0d4592517dd0436a8c9bcddb63099659).
+  - Laufen Pro H8189514, lavamanos de 55 × 48 cm: laufen.com, archivo 3D de la ficha del producto, CAD del fabricante para planear y renderizar espacios. Solo en renders y en el splat; el visor y el IFC llevan una pieza genérica en su lugar.
+  - Robot aspiradora con torre láser y base de carga (tipo Xiaomi): Objaverse / Sketchfab: «Xiaomi Robot Mop - Automatic Vacuum Cleaner» de Kaktus, CC BY 4.0 (Kaktus) (https://sketchfab.com/3d-models/01c808d0ab9f44e184ef3005cf0fe82d).
+<!-- /creditos -->
 - Fotos: renders de Blender Cycles con la geometría del visor; la versión «como foto» es el render retocado con IA (ChatGPT), con personas, carros, árboles y cielo ilustrativos.
 - UNO62: modelado a partir del ayudaventas publicado por el proyecto (representación aproximada, no planos de obra).
 - Parqueaderos, bloque comunal y cerramiento de UNO62: planta general del ayudaventas (la altura del muro es supuesta).
